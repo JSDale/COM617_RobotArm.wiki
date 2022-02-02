@@ -7,3 +7,4 @@ We have been tasked to create an application that will control a robot arm - wit
 ## Useful Links
 
 - [Requirements](Requirements)
+- [Research Findings](research-findings)
