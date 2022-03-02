@@ -9,3 +9,4 @@ We have been tasked to create an application that will control a robot arm - wit
 - [Requirements](Requirements)
 - [Research Findings](research-findings)
 - [Communication with pi](Communication-on-a-raspberry-pi)
+- [GuiDesigns](Gui-Designs)
