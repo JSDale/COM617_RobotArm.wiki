@@ -1,6 +1,6 @@
 ## Bluetooth
 ### PyBluez
-The library pybluez and an apt package called libbluetooth-dev can be used on a pi to listen for Bluetooth connections. A simple guide to using it can be found [here](https://geektechstuff.com/2020/06/01/python-and-bluetooth-part-1-scanning-for-devices-and-services-python/)
+The library pybluez and an apt package called libbluetooth-dev can be used on a pi to listen for Bluetooth connections. A simple guide to using it can be found [here](https://geektechstuff.com/2020/06/01/python-and-bluetooth-part-1-scanning-for-devices-and-services-python/). The GitHub repo for this library can be found [here](https://github.com/pybluez/pybluez)
 
 ## Wi-Fi
 ### Messaging services
