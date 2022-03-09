@@ -1,5 +1,11 @@
-This test plan provides a set of steps to test the use cases against the delivered solution.
 
+# String testing
+sending set messages directly to the arm
+
+# Unit testing
+Testing within the app code
+
+# System Testing
 
 ## Test Case Mapping
 For full details of the test cases see [Use Cases](link here).
