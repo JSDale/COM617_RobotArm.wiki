@@ -8,7 +8,7 @@ _Describe how we do our unit tests_
 # System Testing
 
 ## Test Case Mapping
-For full details of the test cases see [Use Cases](link here).
+For full details of the test cases see [Use Cases](../Use-Cases).
 
 | Test Case | Use Case                           |     | Test Case | Use Case                           | 
 | :---      | :---                               | :---  |:---       | :---                               |
