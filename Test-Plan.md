@@ -1,9 +1,9 @@
 
 # String testing
-sending set messages directly to the arm
+_Describe how we do our string test_
 
 # Unit testing
-Testing within the app code
+_Describe how we do our unit tests_
 
 # System Testing
 
