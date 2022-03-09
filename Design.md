@@ -1,13 +1,13 @@
 # System Diagrams
 ## Robustness Diagram
 
-_Image
+_Image_
 
 ## Sequence Diagrams
 
 ### Sequence 1
 
-_Image
+_Image_
 
 # System Model
 
@@ -24,15 +24,15 @@ Within this project there are two (2) modules:
 ## Models
 ### UML model 1
 
-_Image
+_Image_
 
 There are "n" services
 - service 1
 - service 2
 
-_Describe how they interact
+_Describe how they interact_
 
 # GUI
-_Image
+_Image_
 
 
